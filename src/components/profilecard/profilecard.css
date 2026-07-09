@@ -1,0 +1,164 @@
+.profilecard .profilecard__container {
+    display: grid;
+    grid-template-columns: 0.2fr 1fr;
+    gap: 20px;
+}
+
+.profilecard .profilecard__container .profilecard__container__info {
+    border: 1px solid #ffffff14;
+    border-radius: 7px;
+    padding: 15px;
+    background: #ffffff14;
+}
+
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__image img {
+    height: 100%;
+    width: 100%;
+}
+
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text h1 {
+    font-size: xx-large;
+    font-weight: 600;
+    text-align: center;
+}
+
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text p {
+    font-size: medium;
+    font-weight: 200;
+    text-align: center;
+}
+
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text .profilecard__container__info__text__buttons a {
+    background: var(--secondary-color);
+    padding: 10px 60px;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--black-color);
+    font-weight: 500;
+    border: none;
+    border-radius: 100px;
+    font-size: larger;
+}
+
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text .profilecard__container__info__text__buttons {
+    display: flex;
+    justify-content: center;
+}
+
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.profilecard .profilecard__container .profilecard__container__svg__main__conatiner {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.profilecard .profilecard__container .profilecard__container__svg__main__conatiner .profilecard__container__svg {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    border: 1px solid #ffffff14;
+    background: #ffffff14;
+    border-radius: 7px;
+}
+
+.profilecard .profilecard__container .profilecard__container__svg__main__conatiner .profilecard__container__svg:hover {
+    background: var(--secondary-color);
+    cursor: pointer;
+}
+
+.profilecard .profilecard__container .profilecard__container__svg__main__conatiner .profilecard__container__svg:hover .profilecard__container .profilecard__container__svg {
+    padding: 0;
+}
+
+.profilecard .profilecard__container .profilecard__container__svg__main__conatiner .profilecard__container__svg svg {
+    width: 100%;
+    max-width: 50px;
+    height: 50px;
+}
+
+.profilecard .profilecard__container .profilecard__container__svg__main__conatiner .profilecard__container__svg svg polyline {
+    stroke: white !important;
+    stroke-width: 2px;
+    color: white !important;
+}
+
+.profilecard .profilecard__container .profilecard__container__svg__main__conatiner .profilecard__container__svg svg path {
+    fill: white !important;
+    stroke: white !important;
+    stroke-width: 0px;
+}
+
+.profilecard .profilecard__container .profilecard__container__svg__main__conatiner .profilecard__container__svg:hover polyline {
+    stroke: var(--black-color) !important;
+    stroke-width: 2px;
+    color: var(--black-color) !important;
+}
+
+.profilecard .profilecard__container .profilecard__container__svg {
+    position: relative;
+}
+
+.profilecard .profilecard__container .profilecard__container__svg .icon__text {
+    position: absolute;
+    width: 200px;
+    background: var(--secondary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    top: 0px;
+    left: 100px;
+    height: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(-50px);
+    pointer-events: none;
+
+    transition:
+        opacity 0.4s ease,
+        transform 0.5s ease,
+        visibility 0.5s;
+}
+
+.profilecard .profilecard__container .profilecard__container__svg__home:hover .icon__text,
+.profilecard .profilecard__container .profilecard__container__svg__about:hover .icon__text,
+.profilecard .profilecard__container .profilecard__container__svg__skills:hover .icon__text,
+.profilecard .profilecard__container .profilecard__container__svg__project:hover .icon__text,
+.profilecard .profilecard__container .profilecard__container__svg__experience:hover .icon__text,
+.profilecard .profilecard__container .profilecard__container__svg__education:hover .icon__text,
+.profilecard .profilecard__container .profilecard__container__svg__contact:hover .icon__text {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+.profilecard .profilecard__container .profilecard__container__svg .icon__text p {
+    font-size: x-large;
+    color: black;
+    font-weight: 600;
+}
+
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text .profilecard__container__info__text__socials .social__icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 18px 0;
+}
+
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text__socials .social__icons a {
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 50px;
+    width: 10%;
+}
+
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text .profilecard__container__info__text__lineContent p {
+    margin-top:10px
+}

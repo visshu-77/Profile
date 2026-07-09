@@ -1,0 +1,20 @@
+main.main-layout {
+    display: flex;
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+    gap: 20px;
+    padding-top:45px;
+    position: relative;
+}
+.main-layout section.main-layout__content {
+    width: 60%;
+}
+
+.main-layout aside.main-layout__sidebar {
+    width: 40%;
+}
+.main-layout .main-layout__sidebar section.profilecard {
+    position: fixed;
+    width: 30%;
+}

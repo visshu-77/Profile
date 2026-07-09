@@ -1,0 +1,24 @@
+:root {
+    /* colors */
+    --primary-color: #061D1E;
+    --priamry-light: #213536;
+    --primart-medium: #37494A;
+    --secondary-color: #FFAE01;
+    --white-color: #FFFFFF;
+    --black-color: #000000;
+
+    /* fonts */
+    --font-family: 'figtree', sans-serif;
+
+    /* font sizes */
+    --fs-xs: 12px;
+    --fs-sm: 14px;
+    --fs-base: 16px;
+    --fs-lg: 18px;
+    --fs-xl: 20px;
+    --fs-2xl: 24px;
+    --fs-3xl: 32px;
+    --fs-4xl: 40px;
+    --fs-5xl: 48px;
+
+}
