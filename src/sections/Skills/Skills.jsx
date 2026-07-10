@@ -1,7 +1,108 @@
-const Skills = () =>{
-    return(
-        <h1>Hello from skills</h1>
+import React from "react";
+import { useState } from "react";
+import "./Skills.css";
+
+import htmlIcon from "../../assets/icons/html.svg";
+import jsIcon from "../../assets/icons/java-script.svg";
+import react from "../../assets/icons/physics.svg";
+import nodejs from "../../assets/icons/nodejs.svg";
+import expressjs from "../../assets/icons/programing.svg";
+import shopify from "../../assets/icons/shopify.svg";
+import liquid from "../../assets/icons/brackets-curly.svg";
+import woocommerce from "../../assets/icons/woocommerce.svg";
+import mongodb from "../../assets/icons/server.svg";
+import github from "../../assets/icons/github.svg";
+import vscode from "../../assets/icons/html.svg";
+import postman from "../../assets/icons/server.svg";
+
+const skillsData = {
+    tab1: [
+        { name: "HTML / CSS", icon: htmlIcon, percentage: "90%" },
+        { name: "JavaScript", icon: jsIcon, percentage: "90%" },
+        { name: "React", icon: react, percentage: "85%" }
+    ],
+    tab2: [
+        { name: "Node.js", icon: nodejs, percentage: "80%" },
+        { name: "Express.js", icon: expressjs, percentage: "80%" }
+    ],
+    tab3: [
+        { name: "Shopify", icon: shopify, percentage: "80%" },
+        { name: "Liquid", icon: liquid, percentage: "80%" },
+        { name: "WooCommerce", icon: woocommerce, percentage: "80%" }
+    ],
+    tab4: [
+        { name: "MongoDB", icon: mongodb, percentage: "80%" }
+    ],
+    tab5: [
+        { name: "GitHub", icon: github, percentage: "80%" },
+        { name: "VsCode", icon: vscode, percentage: "80%" },
+        { name: "Postman", icon: postman, percentage: "80%" }
+    ]
+}
+
+const tabs = [
+    { id: "tab1", label: "Frontend" },
+    { id: "tab2", label: "Backend" },
+    { id: "tab3", label: "E-commerce" },
+    { id: "tab4", label: "Database" },
+    { id: "tab5", label: "Tools" }
+]
+
+const Skills = () => {
+    const [activeTab, setActiveTab] = useState("tab1");
+
+    return (
+        <div className="skills_container">
+            <div>
+                <div className="profilecard__container__info__text">
+                    <p>skills</p>
+                </div>
+                <div className="profilecard__container__info__heading">
+                    <h1 className="profilecard__container__info__heading__text">The Tools Behind
+                        <br />Exceptional<span>Design</span>
+                    </h1>
+                </div>
+                <div className="tabs__container">
+                    <div className="tabs__container__first_div">
+                        <div className="tabs__container__headings">
+
+                            {tabs.map(tab => (
+                                <button
+                                    key={tab.id}
+                                    className={
+                                        activeTab === tab.id
+                                            ? "tab active"
+                                            : "tab"
+                                    }
+                                    onClick={() => setActiveTab(tab.id)}
+                                >
+                                    {tab.label}
+                                </button>
+                            ))}
+
+                        </div>
+                        <div className="tabs__container__content">
+                            
+                                <div className="skills__conatiner__skills__icons">
+
+                                    {skillsData[activeTab].map(skill=> (
+                                        <div className="skills__icon" key={skill.name}>
+                                            <div className="skills__icon__img">
+                                                <img src={skill.icon} alt={skill.name} width="50" height="50" loading="lazy"  />
+                                            </div>
+                                            <div className="skills__icon__text">
+                                                <p className="skills__icon__percentage">{skill.percentage}</p>
+                                                <p className="skills__icon__text__content">{skill.name}</p>
+                                            </div>
+                                        </div>  
+                                    ))}
+                                </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     )
 }
 
-export default Skills;
+export default Skills;                                                                  

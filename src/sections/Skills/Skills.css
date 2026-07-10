@@ -1,0 +1,120 @@
+.main-layout .main-layout__content .skills_container {
+    padding-top: 40px;
+    border: 1px solid #ffffff14;
+    border-width: 1px 0 0;
+}
+
+.skills_container .profilecard__container__info__text p {
+    font-size: x-large;
+    color: var(--white-color);
+    line-height: 100%;
+}
+
+.skills_container .profilecard__container__info__heading h1.profilecard__container__info__heading__text {
+    font-size: 80px;
+    font-weight: 600;
+    line-height: 130%;
+}
+
+.skills_container .profilecard__container__info__heading h1.profilecard__container__info__heading__text span {
+    color: var(--secondary-color);
+    font-style: italic;
+    text-decoration: underline;
+}
+
+.skills_container .skills__conatiner__skills__icons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.skills_container .skills__conatiner__skills__icons .skills__icon {
+    background: #ffffff14;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 40px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        background-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.skills__conatiner__skills__icons .skills__icon:hover {
+    transform: scale(1.02);
+    border: 1px solid var(--secondary-color);
+    background: #ffffff1b;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.skills_container .skills__conatiner__skills__icons .skills__icon .skills__icon__img {
+    background: #5a7d7e59;
+    padding: 20px;
+    border-radius: 7px;
+}
+
+.skills_container .skills__conatiner__skills__icons .skills__icon .skills__icon__text p.skills__icon__percentage {
+    font-size: xx-large;
+    font-weight: 600;
+    line-height: 100%;
+}
+
+.skills_container .skills__conatiner__skills__icons .skills__icon .skills__icon__text p.skills__icon__text__content {
+    font-size: small;
+    text-transform: capitalize;
+}
+
+.skills_container .skills__conatiner__skills__icons .skills__icon .skills__icon__text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    gap: 5px;
+}
+
+.skills_container .tabs__container__headings {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.skills_container .tabs__container .tabs__container__first_div .tabs__container__headings button.tab {
+    background: #ffffff14;
+    border: 1px solid transparent;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: medium;
+    cursor: pointer;
+
+    transition:
+        background-color 0.35s ease,
+        border-color 0.35s ease,
+        color 0.35s ease,
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.skills_container button.tab.active {
+    background: transparent !important;
+    border: 1px solid var(--secondary-color) !important;
+    border-color: var(--secondary-color);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.skills_container button.tab:hover {
+    background: transparent !important;
+    border: 1px solid var(--secondary-color) !important;
+    border-color: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
