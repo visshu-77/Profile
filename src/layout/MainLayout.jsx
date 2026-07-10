@@ -21,10 +21,10 @@ const MainLayout = () =>{
                 <Home />
                 <About />
                 <Skills />
-                <Project />
-                <Contact />
                 <Experience />
+                <Project />
                 <Education />
+                <Contact />
             </section>
         </main>
     )

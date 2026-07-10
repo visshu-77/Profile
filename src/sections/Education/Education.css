@@ -1,0 +1,107 @@
+.education-container {
+    padding: 50px 0;
+    border: solid #ffffff14;
+    border-width: 1px 0px 0px;
+}
+
+.education-container .education-content .education-title h3 {
+    font-size: x-large;
+    color: var(--white-color);
+    line-height: 100%;
+}
+.education-container .education-content .education-item-container {
+    margin-top: 20px;
+}
+
+.education-container .education-content .education-item-container .education-item-main .education-item {
+    border: 1px solid #ffffff14;
+    border-radius: 5px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 0.2fr;
+    gap: 5px;
+
+    transition: transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.education-container .education-content .education-item-container .education-item-main .education-item:hover {
+    border-color: var(--secondary-color);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+}
+
+.education-container .education-content .education-item-container .education-item-main .education-item p.text-time {
+    font-size: small;
+    line-height: 100%;
+}
+
+.education-container .education-content .education-item-container .education-item-main .education-item p.text-time span {
+    color: var(--black-color);
+    font-weight: 600;
+}
+
+.education-container .education-content .education-item-container .education-item-main .education-item h2.text-title {
+    font-size: x-large;
+    line-height: 100%;
+    margin-top: 10px;
+    /* color: var(--secondary-color); */
+}
+
+.education-container .education-content .education-item-container .education-item-main .education-item h2.text-title span {
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.education-container .education-content .education-item-container .education-item-main .education-item p.text-description {
+    font-size: medium;
+    line-height: 120%;
+    margin-top: 10px;
+    color: #ffffffb3;
+}
+
+.education-container .education-content .education-item-container .education-item-main .education-item p.text-location {
+    font-size: small;
+    line-height: 100%;
+    margin-top: 20px;
+}
+
+.education-container .education-content .education-item-container .education-item-main {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.education-container .education-item-container .education-item-main .education-item p.text-cgpa {
+    font-size: small;
+    line-height: 100%;
+    margin-top: 10px;
+    width: 100%;
+    max-width: 12%;
+    border: 1px solid #ffffff14;
+    padding: 6px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+
+/* Animation Css */
+/* .education-item {
+    opacity: 0;
+    transform: translateX(-80px);
+    animation: slideInLeft 0.8s ease forwards;
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-80px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+} */

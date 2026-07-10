@@ -8,6 +8,15 @@ html{
     scroll-behavior: smooth;
 }
 
+html,body{
+    background-image: url("../assets/images/bg1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    width: 100%;
+}
+
 body{
     background-color: var(--primary-color);
     color: var(--white-color);

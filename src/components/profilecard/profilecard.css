@@ -38,6 +38,9 @@
     border: none;
     border-radius: 100px;
     font-size: larger;
+    display: flex;
+    gap: 5px;
+    align-items: center;
 }
 
 .profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text .profilecard__container__info__text__buttons {

@@ -1,5 +1,7 @@
 import "./Home.css";
 
+import arrowIcon from "../../assets/icons/arrow1.svg";
+
 const details = {
         firstContent: "Hi, I’m Alex, a dedicated UI/UX Designer",
         secondContent: "Your gateway to innovative design, seamless user experiences, and impactful solutions. Turning complex ideas into user-friendly designs.",
@@ -17,7 +19,7 @@ const Home = () => {
     } = details;
 
     return (
-        <div className="home__container">
+        <div className="home__container" id="home">
             <div className="profilecard__container__info__text">
                 <p>{firstContent}</p>
             </div>
@@ -50,7 +52,7 @@ const Home = () => {
                 </a>
             </div>
             <div className="profilecard__container__info__contact">
-                <a>{contactText}</a>
+                <a>{contactText} <span><img src={arrowIcon} alt="Arrow" className="arrow-icon" width="40" height="40"/></span></a>
             </div>
         </div>
     )

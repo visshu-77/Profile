@@ -1,9 +1,9 @@
 import "./About.css";
 
 const details = {
-    firstContent:"About Us",
-    name:"Alex Carry",
-    description:"Hi, I’m Alex Carry, a dedicated UI/UX Designer with 10 years of experience creating meaningful digital experiences. I specialize in crafting user-centered designs that enhance engagement and drive results. By combining research, creativity, and technical skills, I deliver solutions that not only look great but also function seamlessly."
+    firstContent: "About Us",
+    name: "Vishal Choudhary",
+    description: "Frontend-focused Developer with building scalable and high-performing web applications. Skilled in creating dynamic user interfaces, integrating REST APIs, and delivering client- centric solutions. Holds a Computer Science degree with a specialization in Cyber Security,with a strong understanding of secure coding practices and web application fundamentals",
 }
 
 const About = () => {
@@ -11,9 +11,9 @@ const About = () => {
         firstContent,
         name,
         description
-     } = details;
+    } = details;
     return (
-        <div className="about__container">
+        <div className="about__container" id="about">
             <div className="profilecard__container__info__text">
                 <p>{firstContent}</p>
             </div>
@@ -28,6 +28,6 @@ const About = () => {
             </div>
         </div>
     )
-}
+}               
 
 export default About;

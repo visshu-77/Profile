@@ -1,0 +1,40 @@
+.contact-container {
+    padding: 10px;
+    border: 1px solid #ffffff14;
+    border-radius: 7px;
+    margin-bottom:35px;
+}
+
+.contact-container .contact-form label {
+    font-size: small;
+}
+
+.contact-container .contact-form input, textarea {
+    background: transparent;
+    border: 1px solid #ffffff14;
+    padding: 15px;
+    border-radius: 7px;
+    width: 100%;
+}
+
+.contact-container .contact-form .form-group-main {
+    display: flex;
+    gap: 10px;
+}
+
+.contact-container .contact-form .form-group {
+    width: 50%;
+}
+
+.contact-container .contact-form button.btn.btn-primary {
+    background: var(--secondary-color);
+    padding: 10px;
+    width: 100%;
+    max-width: 15%;
+    border-radius: 300px;
+    color: var(--black-color);
+    font-size: medium;
+    font-weight: 600;
+}
+
+.contact-container .contact-title h2 {font-size: x-large;color: var(--white-color);line-height: 100%;}

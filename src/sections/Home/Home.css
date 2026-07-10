@@ -59,7 +59,10 @@
 }
 
 .home__container .profilecard__container__info__contact a {
-    font-size: 70px;
+    font-size: 60px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
 }
 
 .home__container .profilecard__container__info__contact {

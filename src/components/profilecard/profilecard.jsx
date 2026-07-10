@@ -1,5 +1,7 @@
 import "./profilecard.css";
+
 import profileImage from "../../assets/images/hero-img1.png";
+// import profileImage from "../../assets/images/about-visual.jpeg";
 
 import HomeIcon from "../icons/HomeIcon.jsx";
 import ExperienceIcon from "../icons/ExperienceIcon.jsx";
@@ -14,6 +16,8 @@ import socialIcon2 from "../../assets/icons/s-icon2.svg";
 import socialIcon3 from "../../assets/icons/s-icon3.svg";
 import socialIcon4 from "../../assets/icons/s-icon4.svg";
 import socialIcon5 from "../../assets/icons/s-icon5.svg";
+
+import downloadIcon from "../../assets/icons/download1.svg";
 
 const socialIcons = [
     socialIcon1,
@@ -39,36 +43,43 @@ const menuItems = [
         label: "Home",
         icon: HomeIcon,
         className: "profilecard__container__svg__home",
+        url: "#home",
     },
     {
         label: "About",
         icon: AboutIcon,
         className: "profilecard__container__svg__about",
+        url: "#about",
     },
     {
         label: "Skills",
         icon: SkillsIcon,
         className: "profilecard__container__svg__skills",
+        url: "#skills",
     },
     {
         label: "Experience",
         icon: ExperienceIcon,
         className: "profilecard__container__svg__experience",
+        url: "#experience",
     },
     {
         label: "Project",
         icon: ProjectIcon,
         className: "profilecard__container__svg__project",
+        url: "#project",
     },
     {
         label: "Education",
         icon: EducationIcon,
         className: "profilecard__container__svg__education",
+        url: "#education",
     },
     {
         label: "Contact",
         icon: ContactIcon,
         className: "profilecard__container__svg__contact",
+        url: "#contact",
     },
 ];
 
@@ -77,8 +88,9 @@ const Profilecard = () => {
         <section className="profilecard">
             <div className="profilecard__container page-width">
                 <div className="profilecard__container__svg__main__conatiner">
-                    {menuItems.map(({ label, icon: Icon, className }) => (
-                        <div
+                    {menuItems.map(({ label, icon: Icon, className, url }) => (
+                        <a
+                            href={url}
                             className={`profilecard__container__svg ${className}`}
                             key={label}
                         >
@@ -88,7 +100,7 @@ const Profilecard = () => {
                                     <p>{label}</p>
                                 </div>
                             </div>
-                        </div>
+                        </a>
                     ))}
                 </div>
                 <div className="profilecard__container__info">
@@ -117,6 +129,7 @@ const Profilecard = () => {
                         <div className="profilecard__container__info__text__buttons">
                             <a href={details[0].downloadLink} target="_blank" rel="noopener noreferrer">
                                 {details[0].downloadText}
+                                <span><img src={downloadIcon} alt="Download" className="download-icon" width="20" height="20"/></span>
                             </a>
                         </div>
                         <div className="profilecard__container__info__text__lineContent">

@@ -1,6 +1,72 @@
-const Education = () =>{
-    return(
-        <h1>Hello from education</h1>
+import { motion } from "framer-motion";
+
+import "./Education.css";
+
+const educationData = [
+    {
+        time: "01/07/2021 - 01/07/2025",
+        title: "B.Tech in Computer Science",
+        company: "Cyber Security",
+        description: "Developed and maintained web applications using React and Node.js. Developed and maintained web applications using React and Node.js. Developed and maintained web applications using React and Node.js.",
+        location: "Shree Vaishnav Vidyapeeth Vishwavidyalaya, Indore, Mp",
+        cgpa: "7.5"
+    },
+    {
+        time: "01/01/2025 - 01/08/2025",
+        title: "Senior Secondary Education",
+        company: "PCM",
+        description: "Developed and maintained web applications using React and Node.js.",
+        location: "Gaurav Vaibhav School, Indore, Mp",
+        cgpa: "6.8"
+    },
+    {
+        time: "01/09/2024 - 31/12/2024",
+        title: "Secondary Education",
+        company: "CBSE",
+        description: "Developed and maintained web applications using React and Node.js.",
+        location: "Indore Public School, Sanwer, Mp",
+        cgpa: "6.7"
+    },
+
+];
+
+const Education = () => {
+    return (
+        <div className="education-container" id="education">
+            <div className="education-content">
+                <div className="education-title">
+                    <h3>Education</h3>
+                </div>
+                <div className="education-item-container">
+                    <div className="education-item-main">
+                        {educationData.map((edu, index) => (
+                            <motion.div
+                                key={index}
+                                className="education-item"
+                                initial={{ opacity: 0, x: -100 }}
+                                whileInView={{ opacity: 1, x: 0 }}
+                                transition={{
+                                    duration: 0.6,
+                                    delay: index * 0.2,
+                                    ease: "easeOut",
+                                }}
+                                viewport={{ once: true }}
+                            >
+                                <div>
+                                    <p className="text-time">{edu.time}</p>
+                                    <h2 className="text-title">
+                                        {edu.title} - <span>{edu.company}</span>
+                                    </h2>
+                                    <p className="text-description">{edu.description}</p>
+                                    <p className="text-location">Location: {edu.location}</p>
+                                    <p className="text-cgpa">CGPA: {edu.cgpa}</p>
+                                </div>
+                            </motion.div>
+                        ))}
+                    </div>
+                </div>
+            </div>
+        </div>
     )
 }
 
