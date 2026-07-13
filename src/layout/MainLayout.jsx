@@ -12,7 +12,7 @@ import Skills from "../sections/Skills/Skills";
 
 const MainLayout = () =>{
     return (
-        <main className="main-layout">
+        <main className="main-layout page-width">
             <aside className="main-layout__sidebar">
                 <ProfileCard />
             </aside>

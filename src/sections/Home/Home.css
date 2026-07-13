@@ -109,3 +109,15 @@
     border-radius: 100%;
     background: #ffffff14;
 }
+
+
+@media (min-width:1024px) and (max-width:1500px){
+.home__container .profilecard__container__info__heading h1.profilecard__container__info__heading__text {
+    font-size: 70px;
+    line-height: 105%;
+}
+
+.home__container .profilecard__container__info__text p {
+    font-size: larger;
+}
+}

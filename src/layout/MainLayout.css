@@ -13,8 +13,21 @@ main.main-layout {
 
 .main-layout aside.main-layout__sidebar {
     width: 40%;
+    display:flex;
+    justify-content: end;
 }
 .main-layout .main-layout__sidebar section.profilecard {
     position: fixed;
     width: 30%;
+}
+
+
+@media (min-width:1024px) and (max-width:1500px){
+main.main-layout {
+    padding-top: 10px;
+}
+
+.main-layout .main-layout__sidebar section.profilecard {
+    width: 40%;
+}
 }

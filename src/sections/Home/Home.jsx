@@ -3,7 +3,7 @@ import "./Home.css";
 import arrowIcon from "../../assets/icons/arrow1.svg";
 
 const details = {
-        firstContent: "Hi, I’m Alex, a dedicated UI/UX Designer",
+        firstContent: "Hi I'm vishal Choudhary",
         secondContent: "Your gateway to innovative design, seamless user experiences, and impactful solutions. Turning complex ideas into user-friendly designs.",
         experience: "10 YEARS OF EXPERIENCE",
         contactText: "Lets Work Together"

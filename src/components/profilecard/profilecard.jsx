@@ -30,7 +30,7 @@ const socialIcons = [
 const details = [
     {
         name: "John Doe",
-        description: "Hi, I’m Alex, a dedicated UI/UX Designer with 10 years of experience creating meaningful digital experiences.",
+        description: "Hi I'm Vishal Choudhary",
         socialIcons: socialIcons,
         downloadLink: "#",
         downloadText: "Download Now",

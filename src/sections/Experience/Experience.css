@@ -88,3 +88,9 @@
     border-radius: 100px;
     font-size: small;
 }
+
+@media(min-width:1024px) and (max-width:1500px){ 
+.experience-container .experience-content .experience-item-container .experience-item-main .experience-item .currently__working span {
+    padding: 5px;
+}
+}

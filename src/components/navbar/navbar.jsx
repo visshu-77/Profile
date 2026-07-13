@@ -3,7 +3,7 @@ import './navbar.css';
 const navbar = () => {
     return(
         <header className="navbar">
-            <div className="navbar-container">
+            <div className="navbar-container page-width">
                 <div className="logo_name">
                     <h2 className="logo">Name</h2>
                 </div>
