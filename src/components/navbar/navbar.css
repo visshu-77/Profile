@@ -1,10 +1,10 @@
 .navbar .navbar-container {
     display: flex;
     width: 100%;
-    max-width: 1440px;
-    margin: auto;
-    justify-content: space-between;
     align-items: center;
+}
+.navbar .navbar-container .logo_name {
+    width: 50%;
 }
 
 .navbar .navbar-container .logo_name h2.logo {
@@ -15,8 +15,8 @@
 .navbar .navbar-container .navbar-buttons {
     display: flex;
     align-items: center;
-    width: 30%;
-    /* justify-content: flex-start; */
+    width: 50%;
+    justify-content: end;
     gap: 20px;
 }
 
@@ -33,7 +33,6 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    width: 50%;
 }
 
 .navbar .navbar-container .navbar-buttons .hire-me-button .hire-me a {
@@ -44,4 +43,10 @@
     color: var(--black-color);
     font-size: larger;
     font-weight: 600;
+}
+
+@media (max-width:768px){
+.navbar .navbar-container .logo_name h2.logo{
+    font-size: x-large;
+}
 }

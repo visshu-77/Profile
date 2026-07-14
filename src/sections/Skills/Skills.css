@@ -121,13 +121,57 @@
 
 
 
-@media (min-width:1024px) and (max-width:1500px){
-.skills_container .profilecard__container__info__heading h1.profilecard__container__info__heading__text {
-    font-size: 70px;
-    line-height: 105%;
+@media (min-width:1024px) and (max-width:1500px) {
+    .skills_container .profilecard__container__info__heading h1.profilecard__container__info__heading__text {
+        font-size: 70px;
+        line-height: 105%;
+    }
+
+    .skills_container .profilecard__container__info__text p {
+        font-size: larger;
+    }
 }
 
-.skills_container .profilecard__container__info__text p {
-    font-size: larger;
+
+@media (min-width:768px) and (max-width:1024px) {
+    .skills_container .profilecard__container__info__heading h1.profilecard__container__info__heading__text {
+        font-size: 60px;
+        line-height: 110%;
+    }
 }
+
+
+
+@media (max-width:768px) {
+    .skills_container .profilecard__container__info__heading h1.profilecard__container__info__heading__text {
+        font-size: 28px;
+    }
+
+    .skills_container .profilecard__container__info__text p {
+        font-size: large;
+    }
+
+    .skills_container .tabs__container .tabs__container__first_div .tabs__container__headings button.tab {
+        font-size: x-small;
+        padding: 15px;
+        line-height: 100%;
+    }
+
+    .skills_container .tabs__container__headings {
+        gap: 5px;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    .skills_container .skills__conatiner__skills__icons .skills__icon .skills__icon__img{
+        padding: 15px;
+    }
+    .skills_container .skills__conatiner__skills__icons .skills__icon{
+        padding: 10px;
+    }
+    .skills_container .skills__conatiner__skills__icons .skills__icon .skills__icon__text p.skills__icon__percentage{
+        font-size: larger;
+    }
+    .skills_container .skills__conatiner__skills__icons{
+        grid-template-columns: 1fr 1fr;
+    }
 }

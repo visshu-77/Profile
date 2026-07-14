@@ -165,3 +165,31 @@
 .profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text .profilecard__container__info__text__lineContent p {
     margin-top:10px
 }
+
+@media (max-width:768px){
+.profilecard .profilecard__container .profilecard__container__svg__main__conatiner{
+    display:none;
+}
+.profilecard .profilecard__container{
+    padding:0;
+    grid-template-columns: 1fr;
+}
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text h1{
+    font-size: x-large;
+    margin-top:10px;
+}
+
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text__socials .social__icons a{
+    width:20%;
+    padding:8px;
+}
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text .profilecard__container__info__text__buttons a{
+    padding:10px 20px;
+    font-size: small;
+}
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text p{
+    font-size: small;
+}
+
+
+}

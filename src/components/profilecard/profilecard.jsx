@@ -1,7 +1,7 @@
+import { motion } from "framer-motion";
 import "./profilecard.css";
 
 import profileImage from "../../assets/images/hero-img1.png";
-// import profileImage from "../../assets/images/about-visual.jpeg";
 
 import HomeIcon from "../icons/HomeIcon.jsx";
 import ExperienceIcon from "../icons/ExperienceIcon.jsx";
@@ -19,22 +19,45 @@ import socialIcon5 from "../../assets/icons/s-icon5.svg";
 
 import downloadIcon from "../../assets/icons/download1.svg";
 
+import resume from "../../assets/resume/VishalChoudharyResume.pdf";
+
+// Social Icons with individual links
 const socialIcons = [
-    socialIcon1,
-    socialIcon2,
-    socialIcon3,
-    socialIcon4,
-    socialIcon5
+    {
+        icon: socialIcon1,
+        name: "LinkedIn",
+        url: "https://www.linkedin.com/in/your-profile"
+    },
+    {
+        icon: socialIcon2,
+        name: "GitHub",
+        url: "https://github.com/your-profile"
+    },
+    {
+        icon: socialIcon3,
+        name: "Twitter",
+        url: "https://twitter.com/your-profile"
+    },
+    {
+        icon: socialIcon4,
+        name: "Instagram",
+        url: "https://instagram.com/your-profile"
+    },
+    {
+        icon: socialIcon5,
+        name: "Email",
+        url: "mailto:your-email@example.com"
+    }
 ];
 
 const details = [
     {
-        name: "John Doe",
+        name: "Vishal Choudhary",
         description: "Hi I'm Vishal Choudhary",
         socialIcons: socialIcons,
-        downloadLink: "#",
+        downloadLink: resume,
         downloadText: "Download Now",
-        content:"copyright @ 2026 Your Name. All rights reserved."
+        content: "copyright @ 2026 Your Name. All rights reserved."
     }
 ];
 
@@ -86,7 +109,16 @@ const menuItems = [
 const Profilecard = () => {
     return (
         <section className="profilecard">
-            <div className="profilecard__container page-width">
+            <motion.div
+                className="profilecard__container page-width"
+                initial={{ opacity: 0, y: 10 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: false, amount: 0.3 }}
+                transition={{
+                    duration: 0.8,
+                    ease: "easeOut",
+                }}
+            >
                 <div className="profilecard__container__svg__main__conatiner">
                     {menuItems.map(({ label, icon: Icon, className, url }) => (
                         <a
@@ -105,7 +137,7 @@ const Profilecard = () => {
                 </div>
                 <div className="profilecard__container__info">
                     <div className="profilecard__container__info__image">
-                        <img src={profileImage} alt="John Doe" />
+                        <img src={profileImage} alt="Vishal Choudhary" />
                     </div>
                     <div className="profilecard__container__info__text">
                         <h1>{details[0].name}</h1>
@@ -114,32 +146,51 @@ const Profilecard = () => {
                         </p>
                         <div className="profilecard__container__info__text__socials">
                             <div className="social__icons">
-                                {details[0].socialIcons.map((icon, index) => (
+                                {details[0].socialIcons.map((social) => (
                                     <a
-                                        href="#"
+                                        href={social.url}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        key={index}
+                                        key={social.name}
+                                        aria-label={social.name}
                                     >
-                                        <img src={icon} alt={`Social Icon ${index + 1}`} />
+                                        <img
+                                            src={social.icon}
+                                            alt={social.name}
+                                        />
                                     </a>
                                 ))}
                             </div>
                         </div>
                         <div className="profilecard__container__info__text__buttons">
-                            <a href={details[0].downloadLink} target="_blank" rel="noopener noreferrer">
+                            <a
+                                href={details[0].downloadLink}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
                                 {details[0].downloadText}
-                                <span><img src={downloadIcon} alt="Download" className="download-icon" width="20" height="20"/></span>
+                                <span>
+                                    <img
+                                        src={downloadIcon}
+                                        alt="Download"
+                                        className="download-icon"
+                                        width="20"
+                                        height="20"
+                                    />
+                                </span>
                             </a>
                         </div>
                         <div className="profilecard__container__info__text__lineContent">
-                            <p>{details[0].content}</p>
+                            <p>
+                                {details[0].content}
+                            </p>
                         </div>
                     </div>
                 </div>
-            </div>
+            </motion.div>
         </section>
     );
 };
+
 
 export default Profilecard;

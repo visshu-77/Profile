@@ -1,12 +1,13 @@
+import { motion } from "framer-motion";
 import "./Home.css";
 
 import arrowIcon from "../../assets/icons/arrow1.svg";
 
 const details = {
-        firstContent: "Hi I'm vishal Choudhary",
-        secondContent: "Your gateway to innovative design, seamless user experiences, and impactful solutions. Turning complex ideas into user-friendly designs.",
-        experience: "10 YEARS OF EXPERIENCE",
-        contactText: "Lets Work Together"
+    firstContent: "Hi I'm vishal Choudhary",
+    secondContent: "Your gateway to innovative design, seamless user experiences, and impactful solutions. Turning complex ideas into user-friendly designs.",
+    experience: "1.5 YEARS OF EXPERIENCE",
+    contactText: "Lets Work Together"
 };
 
 
@@ -23,14 +24,30 @@ const Home = () => {
             <div className="profilecard__container__info__text">
                 <p>{firstContent}</p>
             </div>
-            <div className="profilecard__container__info__heading">
+            <motion.div className="profilecard__container__info__heading"
+                initial={{ opacity: 0, x: -100 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: false, amount: 0.3 }}
+                transition={{
+                    duration: 1.7,
+                    ease: "easeOut",
+                }}
+            >
                 <h1 className="profilecard__container__info__heading__text">Designing Intuitive
                     <br />Experiences <span>Inspire</span>
                 </h1>
-            </div>
-            <div className="profilecard__container__info__description">
+            </motion.div>
+            <motion.div className="profilecard__container__info__description"
+                initial={{ opacity: 0, x: -100 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: false, amount: 0.3 }}
+                transition={{
+                    duration: 1.7,
+                    ease: "easeOut",
+                }}
+            >
                 <p>{secondContent}</p>
-            </div>
+            </motion.div>
             <div className="profilecard__container__info__experience">
                 <a href="#" className="experience-circle">
                     <svg viewBox="0 0 200 200" width="180" height="180">
@@ -51,9 +68,17 @@ const Home = () => {
                     </svg>
                 </a>
             </div>
-            <div className="profilecard__container__info__contact">
-                <a>{contactText} <span><img src={arrowIcon} alt="Arrow" className="arrow-icon" width="40" height="40"/></span></a>
-            </div>
+            <motion.div className="profilecard__container__info__contact"
+                initial={{ opacity: 0, x: -100 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: false, amount: 0.3 }}
+                transition={{
+                    duration: 1.7,
+                    ease: "easeOut",
+                }}
+            >
+                <a>{contactText} <span><img src={arrowIcon} alt="Arrow" className="arrow-icon" width="40" height="40" /></span></a>
+            </motion.div>
         </div>
     )
 }

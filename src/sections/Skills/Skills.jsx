@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import React from "react";
 import { useState } from "react";
 import "./Skills.css";
@@ -57,11 +58,19 @@ const Skills = () => {
                 <div className="profilecard__container__info__text">
                     <p>skills</p>
                 </div>
-                <div className="profilecard__container__info__heading">
+                <motion.div className="profilecard__container__info__heading"
+                    initial={{ opacity: 0, x: -100 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: false, amount: 0.3 }}
+                    transition={{
+                        duration: 1.7,
+                        ease: "easeOut",
+                    }}
+                >
                     <h1 className="profilecard__container__info__heading__text">The Tools Behind
                         <br />Exceptional<span>Design</span>
                     </h1>
-                </div>
+                </motion.div>
                 <div className="tabs__container">
                     <div className="tabs__container__first_div">
                         <div className="tabs__container__headings">
@@ -82,21 +91,31 @@ const Skills = () => {
 
                         </div>
                         <div className="tabs__container__content">
-                            
-                                <div className="skills__conatiner__skills__icons">
 
-                                    {skillsData[activeTab].map(skill=> (
-                                        <div className="skills__icon" key={skill.name}>
-                                            <div className="skills__icon__img">
-                                                <img src={skill.icon} alt={skill.name} width="50" height="50" loading="lazy"  />
-                                            </div>
-                                            <div className="skills__icon__text">
-                                                <p className="skills__icon__percentage">{skill.percentage}</p>
-                                                <p className="skills__icon__text__content">{skill.name}</p>
-                                            </div>
-                                        </div>  
-                                    ))}
-                                </div>
+                            <div className="skills__conatiner__skills__icons">
+
+                                {skillsData[activeTab].map(skill => (
+                                    <motion.div className="skills__icon"
+                                        key={skill.name}
+                                        initial={{ opacity: 0, y: 10 }}
+                                        whileInView={{ opacity: 1, y: 0 }}
+                                        viewport={{ once: false, amount: 0.3 }}
+                                        transition={{
+                                            duration: 0.8,
+                                            delay: { skill } * 0.2,
+                                            ease: "easeOut",
+                                        }}
+                                    >
+                                        <div className="skills__icon__img">
+                                            <img src={skill.icon} alt={skill.name} width="50" height="50" loading="lazy" />
+                                        </div>
+                                        <div className="skills__icon__text">
+                                            <p className="skills__icon__percentage">{skill.percentage}</p>
+                                            <p className="skills__icon__text__content">{skill.name}</p>
+                                        </div>
+                                    </motion.div>
+                                ))}
+                            </div>
                         </div>
                     </div>
                 </div>

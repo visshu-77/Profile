@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import "./Experience.css";
 
 const experienceData = [
@@ -22,11 +23,11 @@ const experienceData = [
         description: "Developed and maintained web applications using React and Node.js.",
         location: "Indore, Mp"
     },
-    
+
 ];
 
-const Experience = () =>{
-    return(
+const Experience = () => {
+    return (
         <div className="experience-container" id="experience">
             <div className="experience-content">
                 <div className="experience-title">
@@ -35,17 +36,27 @@ const Experience = () =>{
                 <div className="experience-item-container">
                     <div className="experience-item-main">
                         {experienceData.map((exp, index) => (
-                            <div className="experience-item" key={index}>
+                            <motion.div className="experience-item"
+                                key={index}
+                                initial={{ opacity: 0, x: -100 }}
+                                whileInView={{ opacity: 1, x: 0 }}
+                                viewport={{ once: false, amount: 0.3 }}
+                                transition={{
+                                    duration: 0.8,
+                                    delay: index * 0.2,
+                                    ease: "easeOut",
+                                }}
+                            >
                                 <div>
-                                <p className="text-time">{exp.time}</p>
-                                <h2 className="text-title">{exp.title} - <span>{exp.company}</span></h2>
-                                <p className="text-description">{exp.description}</p>
-                                <p className="text-location">Location: {exp.location}</p>
+                                    <p className="text-time">{exp.time}</p>
+                                    <h2 className="text-title">{exp.title} - <span>{exp.company}</span></h2>
+                                    <p className="text-description">{exp.description}</p>
+                                    <p className="text-location">Location: {exp.location}</p>
                                 </div>
                                 <div className="currently__working">
                                     {index === 0 && <span>Currently Working</span>}
                                 </div>
-                            </div>
+                            </motion.div>
                         ))}
                     </div>
                 </div>

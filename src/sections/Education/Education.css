@@ -88,20 +88,24 @@
 }
 
 
-/* Animation Css */
-/* .education-item {
-    opacity: 0;
-    transform: translateX(-80px);
-    animation: slideInLeft 0.8s ease forwards;
+@media (min-width:768px) and (max-width:1024px){
+.education-container .education-item-container .education-item-main .education-item p.text-cgpa{
+    max-width:15%;
+}
 }
 
-@keyframes slideInLeft {
-    from {
-        opacity: 0;
-        transform: translateX(-80px);
-    }
-    to {
-        opacity: 1;
-        transform: translateX(0);
-    }
-} */
+
+@media (max-width:768px){
+.education-container .education-content .education-item-container .education-item-main .education-item{
+    grid-template-columns: 1fr;
+}
+.education-container .education-content .education-item-container .education-item-main .education-item h2.text-title{
+    font-size: medium;
+}
+.education-container .education-content .education-item-container .education-item-main .education-item p.text-description{
+    font-size: small;
+}
+.education-container .education-item-container .education-item-main .education-item p.text-cgpa{
+    max-width: 40%;
+}
+}

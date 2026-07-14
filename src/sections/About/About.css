@@ -71,3 +71,20 @@
     font-size: large;
 }
 }
+
+
+@media (min-width:768px) and (max-width:1024px){
+.about__container .profilecard__container__info__heading h1.profilecard__container__info__heading__text {
+    font-size: 60px;
+    line-height: 110%;
+}
+}
+
+@media (max-width:768px){
+.about__container .profilecard__container__info__heading h1.profilecard__container__info__heading__text {
+    font-size: 28px;
+}
+.about__container .profilecard__container__info__text p{
+    font-size: large;
+}
+}

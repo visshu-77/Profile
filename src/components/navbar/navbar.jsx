@@ -1,7 +1,21 @@
+import { useContext } from "react";
+import { ThemeContext } from "../../context/ThemeContext";
+
 import './navbar.css';
 
-const navbar = () => {
-    return(
+const data = [
+    {
+        name: "Vishal Choudhary",
+        ThemeText: "Change Theme",
+        buttonText: "Hire Me",
+    }
+]
+
+const Navbar = () => {
+
+    const { toggleTheme, theme } = useContext(ThemeContext);
+
+    return (
         <header className="navbar">
             <div className="navbar-container page-width">
                 <div className="logo_name">
@@ -9,11 +23,18 @@ const navbar = () => {
                 </div>
                 <div className="navbar-buttons">
                     <div className="theme-button">
-                        <a>change theme</a>
+                        <button onClick={toggleTheme}>
+                            {theme === "dark" ? "☀️ Light" : "🌙 Dark"}
+                        </button>
                     </div>
                     <div className="hire-me-button">
-                        <div className="hire-me"><a>Hire Me</a></div>
-                        <div className="menu">menu</div>
+                        <div className="hire-me">
+                            <a href='mailto:vishal676570@gmail.com'>Hire Me</a>
+                        </div>
+                        {/* <div className='hireButton'>
+                            <h1>whatsapp</h1>
+                            <h2>Email</h2>
+                        </div> */}
                     </div>
                 </div>
             </div>
@@ -21,4 +42,4 @@ const navbar = () => {
     )
 }
 
-export default navbar;
+export default Navbar;

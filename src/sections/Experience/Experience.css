@@ -9,6 +9,7 @@
     color: var(--white-color);
     line-height: 100%;
 }
+
 .experience-container .experience-content .experience-item-container {
     margin-top: 20px;
 }
@@ -22,8 +23,8 @@
     gap: 5px;
 
     transition: transform 0.35s ease,
-    border-color 0.35s ease,
-    box-shadow 0.35s ease;
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
 }
 
 .experience-container .experience-content .experience-item-container .experience-item-main .experience-item:hover {
@@ -89,8 +90,30 @@
     font-size: small;
 }
 
-@media(min-width:1024px) and (max-width:1500px){ 
-.experience-container .experience-content .experience-item-container .experience-item-main .experience-item .currently__working span {
-    padding: 5px;
+@media(min-width:1024px) and (max-width:1500px) {
+    .experience-container .experience-content .experience-item-container .experience-item-main .experience-item .currently__working span {
+        padding: 5px;
+    }
+}
+
+
+@media (min-width:768px) and (max-width:1024px) {
+    .experience-container .experience-content .experience-item-container .experience-item-main .experience-item .currently__working span {
+        padding: 5px;
+        font-size: x-small;
+    }
+}
+
+@media (max-width:768px){
+.experience-container .experience-content .experience-item-container .experience-item-main .experience-item{
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+.experience-container .experience-content .experience-item-container .experience-item-main .experience-item h2.text-title{
+    font-size: large;
+    line-height: 130%;
+}
+.experience-container .experience-content .experience-item-container .experience-item-main .experience-item p.text-description {
+    font-size: small;
 }
 }

@@ -38,3 +38,10 @@
 }
 
 .contact-container .contact-title h2 {font-size: x-large;color: var(--white-color);line-height: 100%;}
+
+
+@media (max-width:768px){
+.contact-container .contact-form button.btn.btn-primary{
+max-width:100%;
+}
+}

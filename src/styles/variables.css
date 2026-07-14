@@ -7,6 +7,7 @@
     --white-color: #fff;
     --black-color: #000;
 
+
     /* --primary-color: #fff;
     --priamry-light: #213536;
     --primart-medium: #37494A;
@@ -28,4 +29,13 @@
     --fs-4xl: 40px;
     --fs-5xl: 48px;
 
+}
+
+.light-theme {
+    --primary-color: #ffffff;
+    --primary-light: #f1f1f1;
+    --primary-medium: #dddddd;
+    --secondary-color: #000000;
+    --white-color: #000000;
+    --black-color: #ffffff;
 }

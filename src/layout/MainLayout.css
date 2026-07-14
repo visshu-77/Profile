@@ -4,30 +4,70 @@ main.main-layout {
     max-width: 1500px;
     margin: auto;
     gap: 20px;
-    padding-top:45px;
+    padding-top: 45px;
     position: relative;
 }
+
 .main-layout section.main-layout__content {
     width: 60%;
 }
 
 .main-layout aside.main-layout__sidebar {
     width: 40%;
-    display:flex;
+    display: flex;
     justify-content: end;
 }
+
 .main-layout .main-layout__sidebar section.profilecard {
     position: fixed;
     width: 30%;
 }
 
 
-@media (min-width:1024px) and (max-width:1500px){
-main.main-layout {
-    padding-top: 10px;
+@media (min-width:1024px) and (max-width:1500px) {
+    main.main-layout {
+        padding-top: 10px;
+    }
+
+    .main-layout .main-layout__sidebar section.profilecard {
+        width: 40%;
+    }
 }
 
-.main-layout .main-layout__sidebar section.profilecard {
-    width: 40%;
+@media (min-width:768px) and (max-width:1024px) {
+    main.main-layout {
+        flex-direction: column;
+    }
+
+    .main-layout aside.main-layout__sidebar {
+        width: 100%;
+    }
+
+    .main-layout .main-layout__sidebar section.profilecard {
+        width: 100%;
+        position: unset;
+    }
+
+    .main-layout section.main-layout__content {
+        width: 100%;
+    }
 }
+
+@media (max-width:768px){
+     main.main-layout {
+        flex-direction: column;
+    }
+
+    .main-layout aside.main-layout__sidebar {
+        width: 100%;
+    }
+
+    .main-layout .main-layout__sidebar section.profilecard {
+        width: 100%;
+        position: unset;
+    }
+
+    .main-layout section.main-layout__content {
+        width: 100%;
+    }
 }
