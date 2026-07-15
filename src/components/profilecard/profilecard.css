@@ -12,8 +12,10 @@
 }
 
 .profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__image img {
-    height: 100%;
+    height: 350px;
     width: 100%;
+    max-width: 390px;
+    object-fit: cover;
 }
 
 .profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text h1 {
@@ -180,7 +182,7 @@
 }
 
 .profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text__socials .social__icons a{
-    width:20%;
+    width:11%;
     padding:8px;
 }
 .profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text .profilecard__container__info__text__buttons a{

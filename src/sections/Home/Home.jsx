@@ -77,7 +77,7 @@ const Home = () => {
                     ease: "easeOut",
                 }}
             >
-                <a>{contactText} <span><img src={arrowIcon} alt="Arrow" className="arrow-icon" width="40" height="40" /></span></a>
+                <button>{contactText} <span><img src={arrowIcon} alt="Arrow" className="arrow-icon" width="40" height="40" /></span></button>
             </motion.div>
         </div>
     )

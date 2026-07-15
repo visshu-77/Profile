@@ -5,11 +5,11 @@ import './navbar.css';
 
 import logo from "../../assets/images/logo.png";
 
-const data = [
-    {
-        buttonText: "Hire Me",
-    }
-]
+// const data = [
+//     {
+//         buttonText: "Hire Me",
+//     }
+// ]
 
 const Navbar = () => {
 

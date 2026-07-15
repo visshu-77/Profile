@@ -1,7 +1,8 @@
 import { motion } from "framer-motion";
 import "./profilecard.css";
 
-import profileImage from "../../assets/images/hero-img1.png";
+// import profileImage from "../../assets/images/profileImage.png";
+import profileImage from "../../assets/images/about-visual.jpeg";
 
 import HomeIcon from "../icons/HomeIcon.jsx";
 import ExperienceIcon from "../icons/ExperienceIcon.jsx";
@@ -56,7 +57,7 @@ const details = [
         description: "Every great product starts with a single line of code.",
         socialIcons: socialIcons,
         downloadLink: resume,
-        downloadText: "Download Resume",
+        downloadText: "Resume",
         content: "© 2026 Vishal Choudhary. Crafted with passion and precision."
     }
 ];
