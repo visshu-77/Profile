@@ -1,5 +1,5 @@
-import { useContext } from "react";
-import { ThemeContext } from "../../context/ThemeContext";
+// import { useContext } from "react";
+// import { ThemeContext } from "../../context/ThemeContext";
 
 import './navbar.css';
 
@@ -7,15 +7,13 @@ import logo from "../../assets/images/logo.png";
 
 const data = [
     {
-        name: "Vishal Choudhary",
-        ThemeText: "Change Theme",
         buttonText: "Hire Me",
     }
 ]
 
 const Navbar = () => {
 
-    const { toggleTheme, theme } = useContext(ThemeContext);
+    // const { toggleTheme, theme } = useContext(ThemeContext);
 
     return (
         <header className="navbar">

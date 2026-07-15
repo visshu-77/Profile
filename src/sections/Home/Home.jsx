@@ -49,7 +49,7 @@ const Home = () => {
                 <p>{secondContent}</p>
             </motion.div>
             <div className="profilecard__container__info__experience">
-                <a href="#" className="experience-circle">
+                <a href="#experience" className="experience-circle">
                     <svg viewBox="0 0 200 200" width="180" height="180">
                         <defs>
                             <path

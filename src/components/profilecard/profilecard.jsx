@@ -11,7 +11,7 @@ import EducationIcon from "../icons/EducationIcon.jsx";
 import SkillsIcon from "../icons/SkillsIcon.jsx";
 import AboutIcon from "../icons/AboutIcon.jsx";
 
-import socialIcon1 from "../../assets/icons/s-icon1.svg";
+// import socialIcon1 from "../../assets/icons/s-icon1.svg";
 import socialIcon2 from "../../assets/icons/s-icon2.svg";
 import socialIcon3 from "../../assets/icons/s-icon3.svg";
 import socialIcon4 from "../../assets/icons/s-icon4.svg";
