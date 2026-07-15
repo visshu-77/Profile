@@ -7,7 +7,7 @@ const educationData = [
         time: "01/07/2021 - 01/07/2025",
         title: "B.Tech in Computer Science",
         company: "Cyber Security",
-        description: "Developed and maintained web applications using React and Node.js. Developed and maintained web applications using React and Node.js. Developed and maintained web applications using React and Node.js.",
+        description: "Graduated with expertise in software engineering, secure coding practices, and modern web development technologies.",
         location: "Shree Vaishnav Vidyapeeth Vishwavidyalaya, Indore, Mp",
         cgpa: "7.5"
     },
@@ -15,7 +15,7 @@ const educationData = [
         time: "01/01/2025 - 01/08/2025",
         title: "Senior Secondary Education",
         company: "PCM",
-        description: "Developed and maintained web applications using React and Node.js.",
+        description: "Completed higher secondary education with a focus on science, strengthening analytical thinking and problem-solving skills that sparked my interest in technology.",
         location: "Gaurav Vaibhav School, Indore, Mp",
         cgpa: "6.8"
     },
@@ -23,7 +23,7 @@ const educationData = [
         time: "01/09/2024 - 31/12/2024",
         title: "Secondary Education",
         company: "CBSE",
-        description: "Developed and maintained web applications using React and Node.js.",
+        description: "Established a solid academic foundation while developing curiosity, discipline, and a passion for learning that inspired my journey into software development.",
         location: "Indore Public School, Sanwer, Mp",
         cgpa: "6.7"
     },

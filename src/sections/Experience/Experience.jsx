@@ -6,21 +6,21 @@ const experienceData = [
         time: "01/09/2025 - Present",
         title: "Associate Software Engineer",
         company: "Techinfini Solutions",
-        description: "Developed and maintained web applications using React and Node.js. Developed and maintained web applications using React and Node.js. Developed and maintained web applications using React and Node.js.",
+        description: "Developing scalable React.js, shopify and wordpress applications with REST API integration while collaborating with clients to deliver high-performance, user-centric web solutions.",
         location: "Indore, Mp"
     },
     {
         time: "01/01/2025 - 01/08/2025",
         title: "Web Developer",
         company: "Appzeto pvt. ltd.",
-        description: "Developed and maintained web applications using React and Node.js.",
+        description: "Built and customized Shopify stores, implemented theme enhancements, and integrated third-party APIs to create seamless e-commerce experiences.",
         location: "Indore, Mp"
     },
     {
         time: "01/09/2024 - 31/12/2024",
         title: "Web Developer Intern",
         company: "Logical Softech",
-        description: "Developed and maintained web applications using React and Node.js.",
+        description: "Developed full-stack MERN applications with secure JWT authentication and RESTful APIs while gaining hands-on experience in modern web development.",
         location: "Indore, Mp"
     },
 

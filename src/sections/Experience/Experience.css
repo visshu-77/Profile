@@ -97,7 +97,7 @@
 }
 
 
-@media (min-width:768px) and (max-width:1024px) {
+@media (min-width:767px) and (max-width:1024px) {
     .experience-container .experience-content .experience-item-container .experience-item-main .experience-item .currently__working span {
         padding: 5px;
         font-size: x-small;

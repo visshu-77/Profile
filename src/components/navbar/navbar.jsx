@@ -3,6 +3,8 @@ import { ThemeContext } from "../../context/ThemeContext";
 
 import './navbar.css';
 
+import logo from "../../assets/images/logo.png";
+
 const data = [
     {
         name: "Vishal Choudhary",
@@ -19,13 +21,16 @@ const Navbar = () => {
         <header className="navbar">
             <div className="navbar-container page-width">
                 <div className="logo_name">
-                    <h2 className="logo">Name</h2>
+                    <div className="image__logo">
+                        <img src={logo} alt="Vishal Choudhary" />
+                    </div>
+                    {/* <h2 className="logo">Vishal</h2> */}
                 </div>
                 <div className="navbar-buttons">
                     <div className="theme-button">
-                        <button onClick={toggleTheme}>
+                        {/* <button onClick={toggleTheme}>
                             {theme === "dark" ? "☀️ Light" : "🌙 Dark"}
-                        </button>
+                        </button> */}
                     </div>
                     <div className="hire-me-button">
                         <div className="hire-me">

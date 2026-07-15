@@ -4,8 +4,8 @@ import "./Home.css";
 import arrowIcon from "../../assets/icons/arrow1.svg";
 
 const details = {
-    firstContent: "Hi I'm vishal Choudhary",
-    secondContent: "Your gateway to innovative design, seamless user experiences, and impactful solutions. Turning complex ideas into user-friendly designs.",
+    firstContent: "Associate Software Engineer",
+    secondContent: "Building scalable, user-centric web applications that transform ideas into meaningful digital experiences.",
     experience: "1.5 YEARS OF EXPERIENCE",
     contactText: "Lets Work Together"
 };
@@ -33,8 +33,8 @@ const Home = () => {
                     ease: "easeOut",
                 }}
             >
-                <h1 className="profilecard__container__info__heading__text">Designing Intuitive
-                    <br />Experiences <span>Inspire</span>
+                <h1 className="profilecard__container__info__heading__text">Creating Impact
+                    <br />Through <span>Technology</span>
                 </h1>
             </motion.div>
             <motion.div className="profilecard__container__info__description"

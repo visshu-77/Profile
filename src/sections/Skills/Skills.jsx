@@ -9,12 +9,13 @@ import react from "../../assets/icons/physics.svg";
 import nodejs from "../../assets/icons/nodejs.svg";
 import expressjs from "../../assets/icons/programing.svg";
 import shopify from "../../assets/icons/shopify.svg";
-import liquid from "../../assets/icons/brackets-curly.svg";
+import liquid from "../../assets/icons/shopify.svg";
 import woocommerce from "../../assets/icons/woocommerce.svg";
 import mongodb from "../../assets/icons/server.svg";
 import github from "../../assets/icons/github.svg";
-import vscode from "../../assets/icons/html.svg";
-import postman from "../../assets/icons/server.svg";
+import vscode from "../../assets/icons/vscode.png";
+import postman from "../../assets/icons/postman.png";
+import figma from "../../assets/icons/figma.png";
 
 const skillsData = {
     tab1: [
@@ -37,7 +38,8 @@ const skillsData = {
     tab5: [
         { name: "GitHub", icon: github, percentage: "75%" },
         { name: "VsCode", icon: vscode, percentage: "80%" },
-        { name: "Postman", icon: postman, percentage: "85%" }
+        { name: "Postman", icon: postman, percentage: "85%" },
+        { name: "Figma", icon: figma, percentage: "80%" }
     ]
 }
 
@@ -67,8 +69,8 @@ const Skills = () => {
                         ease: "easeOut",
                     }}
                 >
-                    <h1 className="profilecard__container__info__heading__text">The Tools Behind
-                        <br />Exceptional<span>Design</span>
+                    <h1 className="profilecard__container__info__heading__text">The Code Behind
+                        <br />Digital <span>Excellence</span>
                     </h1>
                 </motion.div>
                 <div className="tabs__container">

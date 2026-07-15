@@ -133,7 +133,7 @@
 }
 
 
-@media (min-width:768px) and (max-width:1024px) {
+@media (min-width:767px) and (max-width:1024px) {
     .skills_container .profilecard__container__info__heading h1.profilecard__container__info__heading__text {
         font-size: 60px;
         line-height: 110%;

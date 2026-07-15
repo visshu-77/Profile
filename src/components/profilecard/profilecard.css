@@ -191,5 +191,10 @@
     font-size: small;
 }
 
+}
 
+@media (min-width:768px) and (max-width:1024px){
+.profilecard .profilecard__container .profilecard__container__info .profilecard__container__info__text__socials .social__icons a{
+    width:6%;
+}
 }

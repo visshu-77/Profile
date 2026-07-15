@@ -96,7 +96,7 @@
     transform: translateY(-1px);
 }
 
-@media (min-width:768px) and (max-width:1024px){
+@media (min-width:767px) and (max-width:1024px){
 .project-container .project-content .project-item h2 {
     font-size: large;
 }

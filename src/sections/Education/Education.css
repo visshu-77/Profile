@@ -88,7 +88,7 @@
 }
 
 
-@media (min-width:768px) and (max-width:1024px){
+@media (min-width:767px) and (max-width:1024px){
 .education-container .education-item-container .education-item-main .education-item p.text-cgpa{
     max-width:15%;
 }

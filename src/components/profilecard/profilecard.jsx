@@ -23,25 +23,25 @@ import resume from "../../assets/resume/VishalChoudharyResume.pdf";
 
 // Social Icons with individual links
 const socialIcons = [
-    {
-        icon: socialIcon1,
-        name: "LinkedIn",
-        url: "https://www.linkedin.com/in/your-profile"
-    },
+    // {
+    //     icon: socialIcon1,
+    //     name: "Github",
+    //     url: "https://github.com/visshu-77"
+    // },
     {
         icon: socialIcon2,
-        name: "GitHub",
-        url: "https://github.com/your-profile"
+        name: "Instagram",
+        url: "https://www.instagram.com/visshu.__7?igsh=ZGUzMzM3NWJiOQ=="
     },
     {
         icon: socialIcon3,
-        name: "Twitter",
-        url: "https://twitter.com/your-profile"
+        name: "Facebook",
+        url: "https://www.facebook.com"
     },
     {
         icon: socialIcon4,
-        name: "Instagram",
-        url: "https://instagram.com/your-profile"
+        name: "linkdin",
+        url: "https://www.linkedin.com/in/vishal-choudhary-14749624b/"
     },
     {
         icon: socialIcon5,
@@ -53,11 +53,11 @@ const socialIcons = [
 const details = [
     {
         name: "Vishal Choudhary",
-        description: "Hi I'm Vishal Choudhary",
+        description: "Every great product starts with a single line of code.",
         socialIcons: socialIcons,
         downloadLink: resume,
-        downloadText: "Download Now",
-        content: "copyright @ 2026 Your Name. All rights reserved."
+        downloadText: "Download Resume",
+        content: "© 2026 Vishal Choudhary. Crafted with passion and precision."
     }
 ];
 
@@ -184,7 +184,7 @@ const Profilecard = () => {
                             <p>
                                 {details[0].content}
                             </p>
-                        </div>
+                         </div>
                     </div>
                 </div>
             </motion.div>
